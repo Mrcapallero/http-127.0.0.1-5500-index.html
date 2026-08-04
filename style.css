@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+}
+
+body {
+    background-color: #f8faf9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hero {
+    background-color: #004d2e;
+    background-image: 
+        radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.15) 0%, transparent 60%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.04) 0px, rgba(255, 255, 255, 0.04) 2px, transparent 2px, transparent 10px),
+        repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.04) 0px, rgba(255, 255, 255, 0.04) 2px, transparent 2px, transparent 10px);
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px 80px 20px;
+    border-bottom: 3px solid #D4AF37;
+}
+
+.hero .badge {
+    background: rgba(255, 255, 255, 0.18);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin: 15px 0 10px 0;
+    font-weight: 900;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.project-banner {
+    margin-top: -40px;
+    margin-bottom: 30px;
+}
+
+.banner-box {
+    background: #ffffff;
+    border-right: 5px solid #D4AF37;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.banner-content {
+    flex: 1;
+}
+
+.banner-box .tag {
+    background-color: #f1f5f9;
+    color: #005A36;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.banner-box p {
+    font-size: 1.05rem;
+    color: #475569;
+    margin-bottom: 12px;
+}
+
+.initiative-link {
+    display: inline-block;
+    color: #e65100;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.initiative-link:hover {
+    color: #bf360c;
+    text-decoration: underline;
+}
+
+.banner-logo img {
+    max-width: 140px;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.banner-logo img:hover {
+    transform: scale(1.03);
+}
+
+section h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #005A36;
+    margin-bottom: 35px;
+}
+
+.achievements {
+    padding: 30px 0 50px 0;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #005A36;
+}
+
+.card .number {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #D4AF37;
+    display: block;
+}
+
+.card h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.15rem;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #64748b;
+}
+
+.team {
+    padding: 40px 0 60px 0;
+    background-color: #ffffff;
+}
+
+.leader-box {
+    background: #005A36;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 280px;
+    margin: 0 auto 25px auto;
+}
+
+.leader-box h3 {
+    font-size: 1.6rem;
+}
+
+.assistants-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.member-card {
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.role {
+    font-size: 0.85rem;
+    color: #D4AF37;
+    font-weight: bold;
+    display: block;
+}
+
+.member-card h4 {
+    font-size: 1.2rem;
+    color: #334155;
+    margin-top: 4px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0f172a;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #D4AF37;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .banner-box {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .banner-logo img {
+        max-width: 120px;
+    }
+}
+/* Leader Section */
+.leader-box {
+    background: #005A36;
+    color: #fff;
+    text-align: center;
+    padding: 25px; /* زيادة التباعد الداخلي */
+    border-radius: 10px;
+    max-width: 320px; /* تكبير الحاوية قليلاً */
+    margin: 0 auto 25px auto;
+}
+
+.leader-box .role {
+    font-size: 1.1rem; /* تكبير كلمة القائد */
+    color: #D4AF37;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.leader-box h3 {
+    font-size: 2.2rem; /* تكبير اسم القائد */
+    font-weight: 900;
+}
+
+/* Members Section */
+.member-card {
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.member-card .role {
+    font-size: 1rem; /* تكبير كلمة مساعد */
+    color: #005A36;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.member-card h4 {
+    font-size: 1.6rem; /* تكبير أسماء المساعدين */
+    color: #1e293b;
+    font-weight: 700;
+}
